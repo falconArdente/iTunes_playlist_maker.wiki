@@ -46,4 +46,13 @@
 ![RACOO](https://github.com/user-attachments/assets/c6396c4b-2695-45f6-bf6f-2a32903ffe2f)
 
 ## Настройки и дополнительные функции
+![dark](https://github.com/user-attachments/assets/31ff54b5-f3e0-400c-805a-801132229a9d)
+![light](https://github.com/user-attachments/assets/b9510d72-60b0-474c-adcc-5cb56540aafd)
+![darkCyr](https://github.com/user-attachments/assets/1e1733ee-ed23-4190-95d3-136076aa1c80)
+
+В разделе настроек приложения есть возможность переключатся между темной и светлой графическими темами, поделиться приложением и открыть линк курса [android-разработчик](https://practicum.yandex.ru/android-developer/), написать на электронную почту и просмотреть электронную документацию по линку в сети.
+
+![shareApp](https://github.com/user-attachments/assets/974ec466-e0d6-4ec6-87ba-c0d47289154c)
+![gmail](https://github.com/user-attachments/assets/9b8c10f0-6bc7-4eef-80bd-6a761a6f8826)
+![finalSmall](https://github.com/user-attachments/assets/6d80e70c-1437-4bc6-aa2d-18a30bf4c83c)
 
